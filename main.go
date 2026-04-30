@@ -11,6 +11,7 @@ func main() {
 	mux := http.NewServeMux()
 
 	mux.HandleFunc("/health", handler.HealthHandler)
+	mux.HandleFunc("/jobs", handler.JobsHandler)
 
 	server := &http.Server{
 		Addr:    ":8080",
